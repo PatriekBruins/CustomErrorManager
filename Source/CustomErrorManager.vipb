@@ -1,4 +1,4 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2022-09-29 08:18:44" Modified_Date="2023-04-24 08:56:17" Creator="pbruins" Comments="" ID="0fc2b362fa2d606f52be43096b11728c">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2022-09-29 08:18:44" Modified_Date="2023-04-24 08:56:17" Creator="pbruins" Comments="Packages the LabVIEW Custom Error Manager, including the Express VI, configuration tooling, database-backed error definitions, and pluggable error text creation classes." ID="0fc2b362fa2d606f52be43096b11728c">
   <Library_General_Settings>
     <Package_File_Name>TriekselSoft_lib_CustomErrorManager</Package_File_Name>
     <Library_Version>1.1.0.28</Library_Version>
